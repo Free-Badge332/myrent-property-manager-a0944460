@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/ezadin2/myrent-property-manager-9f0a8778",
+  "reference": "https://github.com/ezadin2/myrent-property-manager-aa1281eb",
+  "capabilities": [
+    {"capability":"application code and routes","source":"TanStack Start frontend","outcome":"migrate","status":"in_progress","next_action":"Copy and adapt the complete frontend to the Lovable project."},
+    {"capability":"database schema","source":"Drizzle schema and SQL migrations","outcome":"migrate","status":"pending","next_action":"Recreate the schema and access rules in Lovable Cloud."},
+    {"capability":"existing application records","source":"No record export attached","outcome":"pending","status":"blocked","next_action":"Request CSV or JSON table exports after preview."},
+    {"capability":"authentication","source":"Cloud-compatible email/password auth","outcome":"migrate","status":"in_progress","next_action":"Enable email auth and preserve the Admin, Owner and Renter demo sign-ins."},
+    {"capability":"authorization and roles","source":"Admin, owner and renter guards","outcome":"migrate","status":"pending","next_action":"Recreate protected roles and row-level access."},
+    {"capability":"uploaded files","source":"Listing photos and handover evidence","outcome":"migrate","status":"pending","next_action":"Configure storage and preserve upload flows."},
+    {"capability":"backend API","source":"NestJS REST backend","outcome":"migrate","status":"pending","next_action":"Replace unsupported server runtime with Lovable Cloud data access and server functions."},
+    {"capability":"public endpoints and callbacks","source":"Health, Fayda and payment endpoints","outcome":"migrate","status":"pending","next_action":"Inspect callers and preserve supported endpoints; record external provider blockers."},
+    {"capability":"scheduled jobs","source":"None detected","outcome":"not_applicable","status":"verified","next_action":"None."},
+    {"capability":"secrets","source":"Environment variable names only; values excluded","outcome":"pending","status":"pending","next_action":"Request only retained third-party credentials when verification requires them."},
+    {"capability":"cutover","source":"GitHub repository and external backend","outcome":"pending","status":"pending","next_action":"Run the app in the Lovable preview and report any external cutover still needed."},
+    {"capability":"verification","source":"Frontend and backend tests","outcome":"pending","status":"pending","next_action":"Exercise sign-in, role dashboards and representative rental workflows."}
+  ]
+}
